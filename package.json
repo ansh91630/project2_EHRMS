@@ -1,0 +1,14 @@
+{
+  "name": "hrms-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Human Resource Management System (MERN Stack)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix frontend run build"
+  }
+}
